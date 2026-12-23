@@ -1,4 +1,4 @@
-# Local Multi-Agent AI Workspace — Architecture Showcase
+﻿# Local Multi-Agent AI Workspace â€” Architecture Showcase
 
 > **Note:** Built for a single Windows workstation. This repository documents the architecture, trade-offs, and verification results without private configs, credentials, or local filesystem paths.
 
@@ -15,7 +15,7 @@ Instead of chasing a new model every week, I built one local source of truth tha
 ```mermaid
 flowchart LR
     T["Master Rules Template"] --> S["sync_skills.py"]
-    M["49 Master Skills"] --> S
+    M["50 Master Skills"] --> S
     S -->|"compiled instructions"| A["9 Desktop Agents"]
     S -->|"OS directory junctions (0 MB copy)"| A
     H["Local Hub & Monitor"] -->|"30-min checks"| A
@@ -35,16 +35,24 @@ flowchart LR
 ## Verified Results
 
 - **9/9 parity pass** across all configured desktop agents (skills, instruction size, and core MCPs)
-- **49 master skills** synced with **0 duplicate copies**
+- **50 Master Skills** synced with **0 duplicate copies**
 - **37/37 functional checks** passing via scheduled health monitor
 - **Pre-publish audit** (`pii-check`) enforcing secret, git-history, and screenshot checks before sharing
 
+
+## Visuals (Sanitized)
+
+![Agent Bridge Overview](assets/agent-bridge-cover.png)
+
+![9/9 Parity Check Output](assets/parity-pass-sanitized.png)
+
 ## Case Studies
 
-- [Rule, Model, and Security Audit](case-studies/rule-and-model-audit.md) — catching silent contradictions and stale docs across 9 agents.
-- [Local CUDA Lecture Transcription Pipeline](case-studies/local-lecture-pipeline.md) — running speech-to-text and transcript cleanup offline on a 4 GB GPU.
+- [Rule, Model, and Security Audit](case-studies/rule-and-model-audit.md) â€” catching silent contradictions and stale docs across 9 agents.
+- [Local CUDA Lecture Transcription Pipeline](case-studies/local-lecture-pipeline.md) â€” running speech-to-text and transcript cleanup offline on a 4 GB GPU.
 
 ## Author
 
-**Muhammad Sultan Hafidz Herawan** — Information Systems Undergraduate, Universitas Dian Nuswantoro (UDINUS), Semarang.  
+**Muhammad Sultan Hafidz Herawan** â€” Information Systems Undergraduate, Universitas Dian Nuswantoro (UDINUS), Semarang.  
 Portfolio: [e6nola.github.io/portfolio](https://e6nola.github.io/portfolio/)
+
