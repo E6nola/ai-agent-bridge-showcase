@@ -48,12 +48,14 @@ flowchart LR
 
 ## Public Blueprint
 
-- [Agent Bridge — Public Architecture Blueprint (sanitized, safe to share)](AGENT_BRIDGE_BLUEPRINT.md)
+- [Agent Bridge — Public Architecture Blueprint (sanitized .md, safe to share)](AGENT_BRIDGE_BLUEPRINT.md)
+- [Agent Bridge — Public Slide Deck (14 slides, Canva View)](https://www.canva.com/d/TB3O6ZDlZ7tuCRz)
 
 ## Author
 
 **Muhammad Sultan Hafidz Herawan** â€” Information Systems Undergraduate, Universitas Dian Nuswantoro (UDINUS), Semarang.  
 Portfolio: [e6nola.github.io/portfolio](https://e6nola.github.io/portfolio/)
+
 
 
 
