@@ -46,13 +46,10 @@ flowchart LR
 
 ![9/9 Parity Check Output](assets/parity-pass-sanitized.png)
 
-## Case Studies
-
-- [Rule, Model, and Security Audit](case-studies/rule-and-model-audit.md) â€” catching silent contradictions and stale docs across 9 agents.
-
 ## Author
 
 **Muhammad Sultan Hafidz Herawan** â€” Information Systems Undergraduate, Universitas Dian Nuswantoro (UDINUS), Semarang.  
 Portfolio: [e6nola.github.io/portfolio](https://e6nola.github.io/portfolio/)
+
 
 
