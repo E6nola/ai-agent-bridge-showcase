@@ -49,10 +49,10 @@ flowchart LR
 ## Case Studies
 
 - [Rule, Model, and Security Audit](case-studies/rule-and-model-audit.md) â€” catching silent contradictions and stale docs across 9 agents.
-- [Local CUDA Lecture Transcription Pipeline](case-studies/local-lecture-pipeline.md) â€” running speech-to-text and transcript cleanup offline on a 4 GB GPU.
 
 ## Author
 
 **Muhammad Sultan Hafidz Herawan** â€” Information Systems Undergraduate, Universitas Dian Nuswantoro (UDINUS), Semarang.  
 Portfolio: [e6nola.github.io/portfolio](https://e6nola.github.io/portfolio/)
+
 
